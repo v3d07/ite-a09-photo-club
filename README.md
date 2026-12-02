@@ -7,7 +7,7 @@ Vedad Muhić, Wednesday group
 
 ## Part 2
 ![Part 2a](screenshots/02a-gitignore.png)
-![Part 2b](screenshots/0b-gitignore.png)
+![Part 2b](screenshots/02b-gitignore.png)
 
 ## Part 3
 ![Part 3a](screenshots/03a-staging.png)
@@ -31,7 +31,6 @@ Vedad Muhić, Wednesday group
 ## Part 8
 ![Part 8a](screenshots/08a-revert.png)
 ![Part 8b](screenshots/08b-revert.png)
-![Part 8c](screenshots/08c-revert.png)
 
 ## Part 9
 ![Part 9](screenshots/09-history.png)
